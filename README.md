@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/1480-running-sum-of-1d-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1672-richest-customer-wealth](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/1672-richest-customer-wealth) |
+| [2097-valid-arrangement-of-pairs](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3934-smallest-unique-subarray](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/3934-smallest-unique-subarray) |
 ## Binary Search
 |  |
@@ -201,8 +202,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Design
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/1357-apply-discount-every-n-orders) |
+## Depth-First Search
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
