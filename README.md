@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0387-first-unique-character-in-a-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Sorting
 |  |
 | ------- |
@@ -223,4 +225,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/2097-valid-arrangement-of-pairs) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
