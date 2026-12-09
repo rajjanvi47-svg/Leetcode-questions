@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0189-rotate-array) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0054-spiral-matrix) |
 | [1672-richest-customer-wealth](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/1672-richest-customer-wealth) |
 ## Queue
 |  |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0054-spiral-matrix) |
 | [3360-stone-removal-game](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/3360-stone-removal-game) |
 ## Rolling Hash
 |  |
