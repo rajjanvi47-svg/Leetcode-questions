@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0268-missing-number) |
 | [3360-stone-removal-game](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/3360-stone-removal-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1672-richest-customer-wealth](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/1672-richest-customer-wealth) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/2097-valid-arrangement-of-pairs) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/3934-smallest-unique-subarray) |
 ## Binary Search
 |  |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/1051-height-checker) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -234,4 +237,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajjanvi47-svg/Leetcode-questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
